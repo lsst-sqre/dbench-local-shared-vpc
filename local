@@ -1,0 +1,97 @@
+dbench version 4.00 - Copyright Andrew Tridgell 1999-2004
+
+Running for 60 seconds with load '/usr/share/dbench/client.txt' and minimum warmup 12 secs
+0 of 4 processes prepared for launch   0 sec
+4 of 4 processes prepared for launch   0 sec
+releasing clients
+   4        70    12.58 MB/sec  warmup   1 sec  latency 637.017 ms
+   4        90     8.39 MB/sec  warmup   2 sec  latency 636.738 ms
+   4       121     7.34 MB/sec  warmup   3 sec  latency 636.798 ms
+   4       175     7.13 MB/sec  warmup   4 sec  latency 163.183 ms
+   4       230     7.11 MB/sec  warmup   5 sec  latency 323.072 ms
+   4       276     6.92 MB/sec  warmup   6 sec  latency 163.071 ms
+   4       334     6.93 MB/sec  warmup   7 sec  latency 243.005 ms
+   4       382     6.81 MB/sec  warmup   8 sec  latency 202.398 ms
+   4       434     6.81 MB/sec  warmup   9 sec  latency 152.790 ms
+   4       480     6.73 MB/sec  warmup  10 sec  latency 242.129 ms
+   4       533     6.80 MB/sec  warmup  11 sec  latency 255.156 ms
+   4       887     6.55 MB/sec  execute   1 sec  latency 446.859 ms
+   4      1291     6.70 MB/sec  execute   2 sec  latency 122.931 ms
+   4      1415     7.97 MB/sec  execute   3 sec  latency 248.975 ms
+   4      2341     7.82 MB/sec  execute   4 sec  latency 92.752 ms
+   4      2862     9.70 MB/sec  execute   5 sec  latency 133.884 ms
+   4      3237     9.70 MB/sec  execute   6 sec  latency 284.594 ms
+   4      3724    10.87 MB/sec  execute   7 sec  latency 123.868 ms
+   4      4178    10.04 MB/sec  execute   8 sec  latency 142.209 ms
+   4      4644     9.78 MB/sec  execute   9 sec  latency 103.130 ms
+   4      5748    10.33 MB/sec  execute  10 sec  latency 131.759 ms
+   4      6088    10.14 MB/sec  execute  11 sec  latency 93.144 ms
+   4      6489    10.85 MB/sec  execute  12 sec  latency 194.085 ms
+   4      7105    11.54 MB/sec  execute  13 sec  latency 223.107 ms
+   4      7696    11.19 MB/sec  execute  14 sec  latency 181.675 ms
+   4      8178    10.96 MB/sec  execute  15 sec  latency 122.916 ms
+   4      9317    11.24 MB/sec  execute  16 sec  latency 83.110 ms
+   4      9642    11.07 MB/sec  execute  17 sec  latency 121.802 ms
+   4     10035    11.49 MB/sec  execute  18 sec  latency 103.524 ms
+   4     10677    11.93 MB/sec  execute  19 sec  latency 153.036 ms
+   4     11256    11.66 MB/sec  execute  20 sec  latency 162.995 ms
+   4     11733    11.47 MB/sec  execute  21 sec  latency 103.171 ms
+   4     12908    11.70 MB/sec  execute  22 sec  latency 82.945 ms
+   4     13197    11.51 MB/sec  execute  23 sec  latency 113.398 ms
+   4     13596    11.80 MB/sec  execute  24 sec  latency 193.244 ms
+   4     14269    12.14 MB/sec  execute  25 sec  latency 131.945 ms
+   4     14853    11.92 MB/sec  execute  26 sec  latency 122.973 ms
+   4     15299    11.76 MB/sec  execute  27 sec  latency 131.863 ms
+   4     16377    11.88 MB/sec  execute  28 sec  latency 92.913 ms
+   4     16733    11.76 MB/sec  execute  29 sec  latency 162.422 ms
+   4     17160    11.99 MB/sec  execute  30 sec  latency 183.248 ms
+   4     17727    12.24 MB/sec  execute  31 sec  latency 122.944 ms
+   4     18319    12.07 MB/sec  execute  32 sec  latency 84.061 ms
+   4     18827    11.94 MB/sec  execute  33 sec  latency 123.131 ms
+   4     19926    12.04 MB/sec  execute  34 sec  latency 83.876 ms
+   4     20307    11.93 MB/sec  execute  35 sec  latency 163.382 ms
+   4     20710    12.10 MB/sec  execute  36 sec  latency 103.001 ms
+   4     21208    12.09 MB/sec  execute  37 sec  latency 122.999 ms
+   4     21859    12.18 MB/sec  execute  38 sec  latency 193.142 ms
+   4     22410    12.07 MB/sec  execute  39 sec  latency 122.973 ms
+   4     23453    12.14 MB/sec  execute  40 sec  latency 122.125 ms
+   4     23836    12.05 MB/sec  execute  41 sec  latency 163.480 ms
+   4     24251    12.20 MB/sec  execute  42 sec  latency 184.933 ms
+   4     24805    12.31 MB/sec  execute  43 sec  latency 123.210 ms
+   4     25415    12.26 MB/sec  execute  44 sec  latency 241.907 ms
+   4     25959    12.16 MB/sec  execute  45 sec  latency 158.151 ms
+   4     27033    12.22 MB/sec  execute  46 sec  latency 72.958 ms
+   4     27406    12.14 MB/sec  execute  47 sec  latency 153.238 ms
+   4     27805    12.28 MB/sec  execute  48 sec  latency 274.003 ms
+   4     28411    12.43 MB/sec  execute  49 sec  latency 244.744 ms
+   4     28995    12.32 MB/sec  execute  50 sec  latency 121.907 ms
+   4     29503    12.23 MB/sec  execute  51 sec  latency 123.199 ms
+   4     30620    12.29 MB/sec  execute  52 sec  latency 83.074 ms
+   4     30952    12.21 MB/sec  execute  53 sec  latency 143.780 ms
+   4     31375    12.33 MB/sec  execute  54 sec  latency 183.855 ms
+   4     31980    12.46 MB/sec  execute  55 sec  latency 141.577 ms
+   4     32592    12.36 MB/sec  execute  56 sec  latency 121.211 ms
+   4     33092    12.28 MB/sec  execute  57 sec  latency 132.003 ms
+   4     34110    12.33 MB/sec  execute  58 sec  latency 113.772 ms
+   4     34491    12.26 MB/sec  execute  59 sec  latency 82.961 ms
+   4  cleanup  60 sec
+   0  cleanup  60 sec
+
+ Operation      Count    AvgLat    MaxLat
+ ----------------------------------------
+ NTCreateX      23670     2.722   284.664
+ Close          17550     3.857   285.324
+ Rename          1013     6.010   193.232
+ Unlink          4640     2.095   271.387
+ Qpathinfo      21585     1.240   162.968
+ Qfileinfo       3828     1.927   283.845
+ Qfsinfo         3889     2.477   281.095
+ Sfileinfo       2000     3.546   131.834
+ Find            8261     3.817   283.364
+ WriteX         11899     0.033     0.663
+ ReadX          37185     0.142   203.198
+ LockX             80     5.373   102.508
+ UnlockX           80     4.954   101.589
+ Flush           1694     1.974   101.287
+
+Throughput 12.2635 MB/sec  4 clients  4 procs  max_latency=446.859 ms
